@@ -18,7 +18,7 @@ website:
     icon: info-circle
     dismissable: true
     content: |
-      **Upcoming seminar** - Beginning of December 2026 (exact date, time and location TBD). Join our [mailing list](https://forms.cloud.microsoft/e/mf9k8BVtmH) to get updates!
+      **Upcoming seminar** - December 16th at 10:30 am at Campus Mundet, Universitat de Barcelona. Join our [mailing list](https://forms.cloud.microsoft/e/mf9k8BVtmH) to get updates!
     type: info
     position: below-navbar
   image: "/static/img/logo.png"
